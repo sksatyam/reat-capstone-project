@@ -109,7 +109,7 @@ export default function App() {
         </main>
 
         <footer className="border-t border-gray-300 bg-white py-3 text-center text-xs text-gray-600">
-          Campus Event Management System • Sanjib Sa
+          Campus Event Management System • Sanjib Sah
         </footer>
       </div>
     </BrowserRouter>
